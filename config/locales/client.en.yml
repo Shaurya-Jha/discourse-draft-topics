@@ -1,0 +1,7 @@
+en:
+  js:
+    draft_by_tag:
+      composer:
+        save_as_draft: "Save as draft (hidden until published)"
+      publish_button: "Publish draft"
+      publish_failed: "Failed to publish draft topic."

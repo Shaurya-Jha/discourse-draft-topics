@@ -1,0 +1,11 @@
+{{! This template renders the "Publish draft" button in the topic footer }}
+
+{{#if this.showButton}}
+  <button
+    type="button"
+    class="btn btn-primary draft-thread-publish"
+    {{on "click" this.publish}}
+  >
+    {{i18n "draft_by_tag.publish_button"}}
+  </button>
+{{/if}}

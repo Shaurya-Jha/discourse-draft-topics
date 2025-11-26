@@ -1,0 +1,15 @@
+{{!-- assets/javascripts/discourse/templates/components/draft-by-tag-composer-toggle.hbs --}}
+
+{{#if this.shouldShow}}
+  <div class="draft-by-tag-composer-toggle">
+    <label>
+      <input
+        type="checkbox"
+        checked={{this.isChecked}}
+        {{on "change" this.toggleDraft}}
+      />
+      {{!-- {{i18n "draft_by_tag.composer.save_as_draft"}} --}}
+        Save as draft (hidden until published)
+    </label>
+  </div>
+{{/if}}
